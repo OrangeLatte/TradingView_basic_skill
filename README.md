@@ -1,4 +1,4 @@
-# stock-deep-analysis
+# TradingView_basic_skill
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
